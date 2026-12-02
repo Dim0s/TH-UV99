@@ -391,7 +391,7 @@ namespace _8890DTest
 			this.ConAckCom = "FEFEEFEEE600FD";
 			this.ConReadDatAckCom = "FEFEEFEEE4";
 			this.components = null;
-			
+			//base..ctor();
 			this.InitializeComponent();
 			base.StartPosition = FormStartPosition.CenterScreen;
 		}

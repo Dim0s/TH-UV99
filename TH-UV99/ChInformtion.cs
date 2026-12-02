@@ -23,7 +23,7 @@ namespace _8890DTest
 			array[1, 2] = "Line Data Error!";
 			array[1, 3] = "Read First!";
 			this.MessBoxName = array;
-			
+			//base..ctor();
 			this.InitializeComponent();
 		}
 

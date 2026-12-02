@@ -15,7 +15,7 @@ namespace _8890DTest
 			array[0, 0] = "    编程密码:";
 			array[1, 0] = "Program Code:";
 			this.lableArrName = array;
-			
+			//base..ctor();
 			this.InitializeComponent();
 			base.StartPosition = FormStartPosition.CenterScreen;
 		}

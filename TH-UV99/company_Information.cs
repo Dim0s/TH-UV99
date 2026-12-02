@@ -24,7 +24,7 @@ namespace _8890DTest
 			array[1, 4] = "About ";
 			this.MessBoxName = array;
 			this.components = null;
-			
+			//base..ctor();
 			this.InitializeComponent();
 			base.StartPosition = FormStartPosition.CenterScreen;
 		}

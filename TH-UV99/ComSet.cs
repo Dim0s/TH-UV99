@@ -16,6 +16,7 @@ namespace _8890DTest
 			this.ComUseAble = comUseAble;
 			this.ChNumBer = 0;
 			this.StrPath = "E:\\1.icf";
+			//base..ctor();
 			base.StartPosition = FormStartPosition.CenterScreen;
 			this.InitializeComponent();
 		}

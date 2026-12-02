@@ -273,12 +273,12 @@
 			this.set1846S参数ToolStripMenuItem.Click += new global::System.EventHandler(this.set1846S参数ToolStripMenuItem_Click);
 			this.字库IC提取数据ToolStripMenuItem.Name = "字库IC提取数据ToolStripMenuItem";
 			this.字库IC提取数据ToolStripMenuItem.Size = new global::System.Drawing.Size(184, 22);
-            this.字库IC提取数据ToolStripMenuItem.Text = "Extracting data font ICs";
+			this.字库IC提取数据ToolStripMenuItem.Text = "字库IC提取数据";
 			this.字库IC提取数据ToolStripMenuItem.Visible = false;
 			this.字库IC提取数据ToolStripMenuItem.Click += new global::System.EventHandler(this.字库IC提取数据ToolStripMenuItem_Click);
 			this.自动频率生成ToolStripMenuItem.Name = "自动频率生成ToolStripMenuItem";
 			this.自动频率生成ToolStripMenuItem.Size = new global::System.Drawing.Size(184, 22);
-            this.自动频率生成ToolStripMenuItem.Text = "Automatic Frequency Generation";
+			this.自动频率生成ToolStripMenuItem.Text = "自动频率生成";
 			this.自动频率生成ToolStripMenuItem.Visible = false;
 			this.自动频率生成ToolStripMenuItem.Click += new global::System.EventHandler(this.自动频率生成ToolStripMenuItem_Click);
 			this.批写默认值ToolStripMenuItem.DropDownItems.AddRange(new global::System.Windows.Forms.ToolStripItem[]
@@ -288,22 +288,22 @@
 			});
 			this.批写默认值ToolStripMenuItem.Name = "批写默认值ToolStripMenuItem";
 			this.批写默认值ToolStripMenuItem.Size = new global::System.Drawing.Size(184, 22);
-            this.批写默认值ToolStripMenuItem.Text = "Batch-set default values";
+			this.批写默认值ToolStripMenuItem.Text = "批写默认值";
 			this.是ToolStripMenuItem.Name = "是ToolStripMenuItem";
 			this.是ToolStripMenuItem.Size = new global::System.Drawing.Size(88, 22);
-            this.是ToolStripMenuItem.Text = "yes";
+			this.是ToolStripMenuItem.Text = "是";
 			this.是ToolStripMenuItem.Click += new global::System.EventHandler(this.是ToolStripMenuItem_Click);
 			this.否ToolStripMenuItem.Name = "否ToolStripMenuItem";
 			this.否ToolStripMenuItem.Size = new global::System.Drawing.Size(88, 22);
-            this.否ToolStripMenuItem.Text = "no";
+			this.否ToolStripMenuItem.Text = "否";
 			this.否ToolStripMenuItem.Click += new global::System.EventHandler(this.否ToolStripMenuItem_Click);
 			this.生成写频文件ToolStripMenuItem.Name = "生成写频文件ToolStripMenuItem";
 			this.生成写频文件ToolStripMenuItem.Size = new global::System.Drawing.Size(184, 22);
-            this.生成写频文件ToolStripMenuItem.Text = "Generate frequency programming file";
+			this.生成写频文件ToolStripMenuItem.Text = "生成写频文件";
 			this.生成写频文件ToolStripMenuItem.Click += new global::System.EventHandler(this.生成写频文件ToolStripMenuItem_Click);
 			this.旧液晶测试模式ToolStripMenuItem.Name = "旧液晶测试模式ToolStripMenuItem";
 			this.旧液晶测试模式ToolStripMenuItem.Size = new global::System.Drawing.Size(184, 22);
-            this.旧液晶测试模式ToolStripMenuItem.Text = "Legacy LCD Test Mode";
+			this.旧液晶测试模式ToolStripMenuItem.Text = "旧液晶测试模式";
 			this.旧液晶测试模式ToolStripMenuItem.Click += new global::System.EventHandler(this.旧液晶测试模式ToolStripMenuItem_Click);
 			this.helpMenu.DropDownItems.AddRange(new global::System.Windows.Forms.ToolStripItem[]
 			{
@@ -313,17 +313,17 @@
 			});
 			this.helpMenu.Name = "helpMenu";
 			this.helpMenu.Size = new global::System.Drawing.Size(61, 21);
-			this.helpMenu.Text = "Help(&H)";
+			this.helpMenu.Text = "帮助(&H)";
 			this.toolStripSeparator8.Name = "toolStripSeparator8";
 			this.toolStripSeparator8.Size = new global::System.Drawing.Size(176, 6);
 			this.aboutToolStripMenuItem.Name = "aboutToolStripMenuItem";
 			this.aboutToolStripMenuItem.Size = new global::System.Drawing.Size(179, 22);
-            this.aboutToolStripMenuItem.Text = "about(&A) ... ...";
+			this.aboutToolStripMenuItem.Text = "关于(&A) ... ...";
 			this.aboutToolStripMenuItem.Click += new global::System.EventHandler(this.aboutToolStripMenuItem_Click);
 			this.gPS开关ToolStripMenuItem.Name = "gPS开关ToolStripMenuItem";
 			this.gPS开关ToolStripMenuItem.ShortcutKeys = (global::System.Windows.Forms.Keys)262267;
 			this.gPS开关ToolStripMenuItem.Size = new global::System.Drawing.Size(179, 22);
-            this.gPS开关ToolStripMenuItem.Text = "GPS switch";
+			this.gPS开关ToolStripMenuItem.Text = "GPS 开关";
 			this.gPS开关ToolStripMenuItem.Visible = false;
 			this.gPS开关ToolStripMenuItem.Click += new global::System.EventHandler(this.gPS开关ToolStripMenuItem_Click);
 			this.toolStrip.ImageScalingSize = new global::System.Drawing.Size(32, 32);

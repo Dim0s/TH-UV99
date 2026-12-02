@@ -2,6 +2,7 @@
 using System.IO;
 using System.Text;
 using System.Windows.Forms;
+using Microsoft.International.Converters.TraditionalChineseToSimplifiedConverter;
 
 namespace _8890DTest
 {
@@ -744,7 +745,16 @@ namespace _8890DTest
 		}
 
 		// Token: 0x0600028A RID: 650 RVA: 0x00044D7C File Offset: 0x00042F7C
+		public static string SimplifiedToTraditional(string Text)
+		{
+			return ChineseConverter.Convert(Text, 0);
+		}
 
+		// Token: 0x0600028B RID: 651 RVA: 0x00044D98 File Offset: 0x00042F98
+		public static string TraditionalToSimplified(string Text)
+		{
+            return ChineseConverter.Convert(Text, (ChineseConversionDirection)1);
+		}
 
 		// Token: 0x0600028C RID: 652 RVA: 0x00044DB4 File Offset: 0x00042FB4
 		public static string hanziTOGbk_ChangePro1(string StrTemp)
@@ -763,6 +773,7 @@ namespace _8890DTest
 				byte[] bytes;
 				if (1 == Class1.GITraditionalChEn)
 				{
+					StrTemp = Class1.TraditionalToSimplified(StrTemp);
 					bytes = Encoding.GetEncoding("GBK").GetBytes(StrTemp);
 				}
 				else
@@ -887,6 +898,7 @@ namespace _8890DTest
 								if (1 == Class1.GITraditionalChEn)
 								{
 									text2 = Encoding.GetEncoding("GBK").GetString(array);
+									text2 = Class1.SimplifiedToTraditional(text2);
 								}
 								else
 								{

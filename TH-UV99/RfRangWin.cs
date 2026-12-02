@@ -51,7 +51,7 @@ namespace _8890DTest
 			this.FreBandSelName = array;
 			this.FirstLoad = 1;
 			this.GiFileNameRang = "8890D_TempFile.icf";
-			
+			//base..ctor();
 			this.InitializeComponent();
 			base.StartPosition = FormStartPosition.CenterScreen;
 		}

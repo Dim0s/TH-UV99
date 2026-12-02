@@ -6651,7 +6651,7 @@ namespace _8890DTest
 			this.CommuCt = 0;
 			this.CommuItem = 0;
 			this.components = null;
-			
+			//base..ctor();
 			this.InitializeComponent();
 			base.StartPosition = FormStartPosition.CenterScreen;
 		}

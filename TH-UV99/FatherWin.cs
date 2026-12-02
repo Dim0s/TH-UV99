@@ -112,7 +112,7 @@ namespace _8890DTest
 			array[1, 4] = "Read First！";
 			this.MessBoxName = array;
 			this.components = null;
-			
+			//base..ctor();
 			this.InitializeComponent();
 			base.StartPosition = FormStartPosition.CenterScreen;
 		}
@@ -537,7 +537,7 @@ namespace _8890DTest
 			Class1.CompleteTime = completeTime;
 			if (Class1.GbTestModEn || Class1.FactoryEn)
 			{
-				string text = "C:/Program Files/SetUV88.dll";
+                string text = System.IO.Path.Combine(Application.StartupPath, "SetUV88.dll");
 				if (!File.Exists(text))
 				{
 					string text2 = this.MessBoxName[Class1.English_En, 3];
@@ -1172,7 +1172,7 @@ namespace _8890DTest
 		// Token: 0x0600018C RID: 396 RVA: 0x0001C96D File Offset: 0x0001AB6D
 		private void 自动频率生成ToolStripMenuItem_Click(object sender, EventArgs e)
 		{
-			Class1.AutoChSet(156.05, "C:\\ConTempFile.icf");
+			Class1.AutoChSet(156.05, "E:\\1234\\8890DTest\\8890DTest\\bin\\Debug\\ConTempFile.icf");
 			this.saveToolStripMenuItem_Click(sender, e);
 		}
 

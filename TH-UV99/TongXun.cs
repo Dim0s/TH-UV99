@@ -52,7 +52,7 @@ namespace _8890DTest
 			array[1, 16] = "Connect Error";
 			this.MessBoxName = array;
 			this.components = null;
-			
+			//base..ctor();
 			this.InitializeComponent();
 			base.StartPosition = FormStartPosition.CenterScreen;
 			base.ControlBox = false;

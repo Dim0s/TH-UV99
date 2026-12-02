@@ -17,7 +17,7 @@ namespace _8890DTest
 			array[1, 0] = "Frequency Out Off Rang  [300HZ,3116HZ]!";
 			array[1, 1] = "Line Data Error!";
 			this.MessBoxName = array;
-			
+			//base..ctor();
 			this.InitializeComponent();
 			base.StartPosition = FormStartPosition.CenterScreen;
 		}

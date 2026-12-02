@@ -18,7 +18,7 @@ namespace _8890DTest
 			array[1, 1] = "Line Data Error!";
 			this.MessBoxName = array;
 			this.components = null;
-			
+			//base..ctor();
 			this.InitializeComponent();
 			base.StartPosition = FormStartPosition.CenterScreen;
 		}

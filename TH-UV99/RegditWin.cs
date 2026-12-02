@@ -21,14 +21,14 @@ namespace _8890DTest
 			array[0, 3] = "注 册";
 			array[0, 4] = "注册成功,谢谢使用！";
 			array[0, 5] = "注册失败，请联系软件人员！";
-			array[1, 0] = " Code:";
+			array[1, 0] = " Code::";
 			array[1, 1] = "Reg Code:";
 			array[1, 2] = "Radio Code";
 			array[1, 3] = "注 册";
 			array[1, 4] = "Regedit Succed！";
 			array[1, 5] = "             Regedit Fail!";
 			this.MessBoxName = array;
-			
+			//base..ctor();
 			this.InitializeComponent();
 			base.StartPosition = FormStartPosition.CenterScreen;
 		}
@@ -55,6 +55,8 @@ namespace _8890DTest
 			}
 			catch (Exception ex)
 			{
+
+                Console.WriteLine("Error DISK ID: " + ex.ToString());
 				result = "15497802";
 			}
 			return result;
@@ -114,7 +116,7 @@ namespace _8890DTest
 				switch (i)
 				{
 				case 0:
-					strtemp = "win32_logicaldisk.deviceid=\"c:\"";
+					strtemp = "win32_logicaldisk.deviceid=\"C:\"";
 					break;
 				case 1:
 					strtemp = "win32_logicaldisk.deviceid=\"D:\"";
@@ -197,7 +199,7 @@ namespace _8890DTest
 		private string Regdit_Code = "";
 
 		// Token: 0x040006FC RID: 1788
-		public string FileNameTemp = "C:/Program Files/SetUV88.dll";
+        public string FileNameTemp = System.IO.Path.Combine(Application.StartupPath, "SetUV88.dll");
 
 		// Token: 0x040006FD RID: 1789
 		private string[,] MessBoxName;
