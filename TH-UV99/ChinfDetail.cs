@@ -22,7 +22,7 @@ namespace _8890DTest
 			this.GbChChangeen = false;
 			this.GbFirDisEn = true;
 			this.components = null;
-			
+			//base..ctor();
 			this.InitializeComponent();
 			base.StartPosition = FormStartPosition.CenterScreen;
 		}

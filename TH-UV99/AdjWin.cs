@@ -166,7 +166,7 @@ namespace _8890DTest
 			this.ConAckCom = "52004100";
 			this.ConReadDatAckCom = "5200FF";
 			this.components = null;
-			
+			//base..ctor();
 			this.InitializeComponent();
 		}
 
@@ -2645,7 +2645,7 @@ namespace _8890DTest
 			string text = this.Get_Write_Str();
 			string str = Class1.StrHexAutoAdd0Pro((long)(b + 2), 2) + Class1.StrHexAutoAdd0Pro((long)this.IicAddress, 4);
 			text = this.ConTxWriteCom + str + text;
-            byte sendByteCt = (byte)(b + 6);
+			byte sendByteCt = (byte)(b + 6);
 			text = Class1.Chga_z_ToA_Z(text);
 			this.SendComDatPro(text, sendByteCt, 4);
 		}
