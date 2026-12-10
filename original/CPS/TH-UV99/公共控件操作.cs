@@ -140,11 +140,11 @@ namespace _8890DTest
 		{
 			if (numericUpDownx.Value == numericUpDownx.Maximum)
 			{
-				numericUpDownx.Value = ++numericUpDownx.Minimum;
+				numericUpDownx.Value = numericUpDownx.Minimum + 1m;
 			}
 			else if (numericUpDownx.Value == numericUpDownx.Minimum)
 			{
-				numericUpDownx.Value = --numericUpDownx.Maximum;
+				numericUpDownx.Value = numericUpDownx.Maximum -1m;
 			}
 		}
 
